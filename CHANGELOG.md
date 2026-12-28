@@ -84,6 +84,66 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [3.0.0](https://github.com/tada5hi/vitron/compare/v2.4.0...v3.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* invalid options in vitron.config fail with an error instead of being ignored or replaced by a default, and vitron dev fails if the port of a Nuxt, Next.js or custom renderer is already in use.
+* an invalid port in the Vitron config or --port now fails instead of falling back to another port.
+* **deps:** custom renderer commands now run through a shell, and a failed renderer build stops vitron build.
+* **apps:** custom renderer commands now run through a shell, and a failed renderer build stops vitron build.
+* custom renderer commands now run through a shell, and a failed renderer build stops vitron build.
+* **dev:** Vitron now provides import-only ESM exports, no longer publishes CommonJS artifacts, and requires Node.js >=24.15.0.
+
+### Features
+
+* add a start page to the scaffold and print the next steps ([51bb960](https://github.com/tada5hi/vitron/commit/51bb960ba1ec5b0b44fc214f23b6e33b73538caf))
+* adopt dependency features, validate ports and style CLI output ([#1177](https://github.com/tada5hi/vitron/issues/1177)) ([b99ff5f](https://github.com/tada5hi/vitron/commit/b99ff5f8fd8cb879ffc2520bf04743b6cae9f637))
+* bump vite to v5.x and rollup to v4.x ([a243f28](https://github.com/tada5hi/vitron/commit/a243f28d4bac116b13319660f683bcc0b283acdd))
+* harden renderer commands, add Next 14+ and end dev with Electron ([#1150](https://github.com/tada5hi/vitron/issues/1150)) ([19b2e26](https://github.com/tada5hi/vitron/commit/19b2e269c4728aacf72bf71ba493321d4f8f5e3c))
+* match the logo to the terminal color scheme ([10dcf3a](https://github.com/tada5hi/vitron/commit/10dcf3a5d6479112e72712bf4468128898ba4be9))
+* report invalid config options and update dependencies ([#1180](https://github.com/tada5hi/vitron/issues/1180)) ([c57e671](https://github.com/tada5hi/vitron/commit/c57e671c718dbd7bd47bfb21660ec713a4f0d2d2)), refs [#1179](https://github.com/tada5hi/vitron/issues/1179)
+* support for electron v29 ([1e8591d](https://github.com/tada5hi/vitron/commit/1e8591dd96f713fd654bd0ed401b008ab91c49f4))
+
+
+### Bug Fixes
+
+* adjusted electron peer-dependency version ([88cfc0a](https://github.com/tada5hi/vitron/commit/88cfc0ad4dbf9c9aa988523e391698b80b83105a))
+* **deps:** bump @rollup/plugin-replace from 5.0.5 to 5.0.7 ([#809](https://github.com/tada5hi/vitron/issues/809)) ([3dfa754](https://github.com/tada5hi/vitron/commit/3dfa7545d7e4603ccb8f9092551dfea49fc0216d))
+* **deps:** bump actions/checkout from 6 to 7 ([#1132](https://github.com/tada5hi/vitron/issues/1132)) ([6199ba2](https://github.com/tada5hi/vitron/commit/6199ba25aa6c66a3ea38124aace057cde5f1b7c7))
+* **deps:** bump locter from 1.2.2 to 1.3.0 ([#665](https://github.com/tada5hi/vitron/issues/665)) ([23a1ea6](https://github.com/tada5hi/vitron/commit/23a1ea65d11d7d2fc50c41180d28e3ddcfafb3c1))
+* **deps:** bump locter from 2.1.0 to 2.1.2 ([#984](https://github.com/tada5hi/vitron/issues/984)) ([9920319](https://github.com/tada5hi/vitron/commit/9920319ec4835623a7b36a5c8881380ab2f313f2))
+* **deps:** bump locter to v2.x ([7c1efd2](https://github.com/tada5hi/vitron/commit/7c1efd26d920a5dadd0e0dceaab726fef88a5bc8))
+* **deps:** bump picocolors from 1.0.0 to 1.0.1 ([#770](https://github.com/tada5hi/vitron/issues/770)) ([9818644](https://github.com/tada5hi/vitron/commit/981864494953dfd96c43d5e8106eaedafd1b0bea))
+* **deps:** bump picocolors from 1.0.1 to 1.1.0 ([#944](https://github.com/tada5hi/vitron/issues/944)) ([9df87ff](https://github.com/tada5hi/vitron/commit/9df87ffe8e73bd6bcad5c1c105762d4cb6e21f66))
+* **deps:** bump semver and @types/semver ([#771](https://github.com/tada5hi/vitron/issues/771)) ([35eae09](https://github.com/tada5hi/vitron/commit/35eae0993bf9ca6038ee49e9bf7ff63e485f539b))
+* **deps:** bump semver from 7.6.2 to 7.6.3 ([#868](https://github.com/tada5hi/vitron/issues/868)) ([a34ca4b](https://github.com/tada5hi/vitron/commit/a34ca4b184aeaed06de68297460a170b8b5a3062))
+* **deps:** bump smob from 1.4.1 to 1.5.0 ([#775](https://github.com/tada5hi/vitron/issues/775)) ([6230888](https://github.com/tada5hi/vitron/commit/6230888fc2236e7300875d2b6284456213e1d5f9))
+* **deps:** bump the majorprod group with 3 updates ([#1098](https://github.com/tada5hi/vitron/issues/1098)) ([4cbaaae](https://github.com/tada5hi/vitron/commit/4cbaaaed9be591081e16a3bfcf878fde1145a25d))
+* **deps:** bump the majorprod group with 3 updates ([#1122](https://github.com/tada5hi/vitron/issues/1122)) ([23c1516](https://github.com/tada5hi/vitron/commit/23c151692eb2813f8fc9f1cf0744e8a74b4dbc89))
+* **deps:** bump the minorandpatch group across 1 directory with 4 updates ([#1102](https://github.com/tada5hi/vitron/issues/1102)) ([dff5f42](https://github.com/tada5hi/vitron/commit/dff5f425ec5b76c94bc119fb303861484e228147))
+* **deps:** bump vite from 5.0.11 to 5.2.8 ([#758](https://github.com/tada5hi/vitron/issues/758)) ([d959ef3](https://github.com/tada5hi/vitron/commit/d959ef3478623f97342a2e9e0a3ae578e8a7fe9c))
+* **deps:** bump vite from 5.2.11 to 5.3.2 ([#845](https://github.com/tada5hi/vitron/issues/845)) ([67f592b](https://github.com/tada5hi/vitron/commit/67f592b08a1318e812022029536762ae141f3dd4))
+* **deps:** bump vite from 5.2.8 to 5.2.11 ([#779](https://github.com/tada5hi/vitron/issues/779)) ([beea370](https://github.com/tada5hi/vitron/commit/beea37016f89bfffe0c08490eeee73785df7a669))
+* **deps:** bump vite from 5.3.2 to 5.4.8 ([#982](https://github.com/tada5hi/vitron/issues/982)) ([182a785](https://github.com/tada5hi/vitron/commit/182a785aba68bd6ee0d281e5d564c05cb4b5f400))
+* **deps:** bump zod from 3.22.4 to 3.23.8 ([#773](https://github.com/tada5hi/vitron/issues/773)) ([3d8c5d2](https://github.com/tada5hi/vitron/commit/3d8c5d21d8442f15aea01e5fa7fd79b41806eab0))
+* make scaffolded projects build on Linux and update the templates ([#1182](https://github.com/tada5hi/vitron/issues/1182)) ([0044394](https://github.com/tada5hi/vitron/commit/0044394ec76a80154633a191c4f86acfbc5dc6ae))
+* **peer-deps:** allow all electron versions &gt;=20.x ([98235e6](https://github.com/tada5hi/vitron/commit/98235e6cafd87851d80d34c9c78065c2ecdb44d2))
+* permit electron v28.x ([919a77e](https://github.com/tada5hi/vitron/commit/919a77e4842d6b64231eb0d9423ae5499954fbdc))
+* serialize Electron restarts and add Playwright coverage ([#1144](https://github.com/tada5hi/vitron/issues/1144)) ([08e07a5](https://github.com/tada5hi/vitron/commit/08e07a519ea55e6924a1fb7d1db7b7c6cf727351))
+
+
+### Code Refactoring
+
+* **apps:** share main and preload build policy ([#1152](https://github.com/tada5hi/vitron/issues/1152)) ([8d64927](https://github.com/tada5hi/vitron/commit/8d6492712df8e4e3d77c2ee7d663f388df5b1c38))
+* **dev:** own the dev lifecycle and move to routup 6 ([#1147](https://github.com/tada5hi/vitron/issues/1147)) ([706839a](https://github.com/tada5hi/vitron/commit/706839a5a1e5edc186d40622d0a16286c708dc6c))
+
+
+### Build System
+
+* **deps:** move to Vite 8 ([#1155](https://github.com/tada5hi/vitron/issues/1155)) ([8e78532](https://github.com/tada5hi/vitron/commit/8e7853289095aacca4b423901b386294b574c87d))
+
 ## [2.4.0](https://github.com/tada5hi/vitron/compare/v2.3.0...v2.4.0) (2025-04-04)
 
 
